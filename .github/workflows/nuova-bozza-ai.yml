@@ -1,0 +1,46 @@
+name: Nuova Bozza AI (Gemini)
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Argomento o titolo della guida'
+        required: true
+        type: string
+      category:
+        description: 'Categoria'
+        required: true
+        type: choice
+        options:
+          - Smartphone
+          - PC & Windows
+          - Sicurezza
+          - App & Social
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Genera bozza con Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TOPIC: ${{ github.event.inputs.topic }}
+          CATEGORY: ${{ github.event.inputs.category }}
+        run: node generate-draft.js
+
+      - name: Salva la bozza nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add content/articles.json
+          git commit -m "Bozza AI: ${{ github.event.inputs.topic }}"
+          git push
