@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "come-liberare-spazio-su-iphone",
+    "title": "Come liberare spazio su iPhone in 5 minuti",
+    "category": "Smartphone",
+    "summary": "Scopri cosa occupa più memoria e recupera subito gigabyte preziosi senza cancellare foto importanti.",
+    "status": "published",
+    "date": "2026-12-24",
+    "content": "<h2>1. Controlla cosa occupa spazio</h2><p>Apri <strong>Impostazioni &gt; Generali &gt; Spazio iPhone</strong> e attendi il caricamento del grafico.</p><div class=\"box-tip\"><strong>Consiglio:</strong> Attiva <em>Rimuovi app non usate</em> per liberare spazio mantenendo i dati salvati.</div><h2>2. Svuota la cache di browser e app</h2><p>Le app di messaggistica accumulano facilmente gigabyte di file temporanei. Puliscili dalle impostazioni interne dell'app.</p><h2>3. Gestisci video e duplicati</h2><p>Nell'app <strong>Foto</strong> controlla la sezione <em>Duplicati</em> e riduci la dimensione dei video più lunghi in 4K.</p>"
+  },
+  {
+    "slug": "rendere-piu-veloce-windows-11",
+    "title": "Come rendere più veloce Windows 11 senza formattare",
+    "category": "PC & Windows",
+    "summary": "Disattiva i programmi inutili all'avvio, pulisci i file temporanei e ridai sprint al tuo computer.",
+    "status": "published",
+    "date": "2026-12-20",
+    "content": "<h2>1. Gestisci le app all'avvio</h2><p>Premi <strong>Ctrl + Shift + Esc</strong> per aprire Gestione attività, vai su <em>App di avvio</em> e disabilita tutto ciò che non ti serve subito.</p><h2>2. Attiva il Sensore memoria</h2><p>Apri <strong>Impostazioni &gt; Sistema &gt; Archiviazione</strong> e attiva il Sensore memoria per rimuovere in automatico i file temporanei.</p>"
+  },
+  {
+    "slug": "creare-password-sicure",
+    "title": "Come creare password sicure e facili da ricordare",
+    "category": "Sicurezza",
+    "summary": "Il metodo delle passphrase e la verifica in due passaggi per proteggere email, social e banca online.",
+    "status": "draft",
+    "date": "2026-12-24",
+    "content": "<h2>1. Usa una passphrase lunga</h2><p>Una combinazione di 4 parole non collegate tra loro è più sicura e facile da ricordare di una password corta.</p>"
+  }
+]
